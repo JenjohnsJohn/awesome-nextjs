@@ -1,0 +1,50 @@
+[
+  {
+    "name": "next-intl",
+    "category": "nextjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/next-intl",
+    "usage": "Localize routes and messages",
+    "install": "npm install next-intl"
+  },
+  {
+    "name": "next-auth",
+    "category": "nextjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/next-auth",
+    "usage": "Integrate identity providers",
+    "install": "npm install next-auth"
+  },
+  {
+    "name": "@next/mdx",
+    "category": "nextjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/@next/mdx",
+    "usage": "Compile documentation pages",
+    "install": "npm install @next/mdx"
+  },
+  {
+    "name": "next-themes",
+    "category": "nextjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/next-themes",
+    "usage": "Persist color mode",
+    "install": "npm install next-themes"
+  },
+  {
+    "name": "zod",
+    "category": "nextjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/zod",
+    "usage": "Check server input",
+    "install": "npm install zod"
+  },
+  {
+    "name": "@playwright/test",
+    "category": "nextjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/@playwright/test",
+    "usage": "Exercise deployed routes",
+    "install": "npm install @playwright/test"
+  }
+]
